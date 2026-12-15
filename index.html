@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebin Thomas | Portfolio</title>
+  <meta name="description" content="Portfolio of Ebin Thomas, Computer Science student at the University of St. Thomas.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#about">Ebin Thomas</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ABOUT ME -->
+  <section id="about">
+    <h1>Ebin Thomas</h1>
+    <p class="subtitle">B.S. Computer Science, University of St. Thomas (May 2027) &middot; Minors in Data Science, Math, and English</p>
+    <p class="links">
+      <a href="https://github.com/EbinTKalloor">GitHub</a>
+      <a href="https://linkedin.com/in/ebin-thomas-a95a30295">LinkedIn</a>
+      <a href="files/Ebin_Thomas_Resume.pdf">Resume (PDF)</a>
+    </p>
+
+    <p>I'm a computer science student interested in software engineering, cybersecurity, and building tools that people find easy to use. I've worked across the full stack: React and TypeScript front ends, AWS back ends with Cognito and SST, and a Next.js platform built for a real community partner, the Minnesota Pollution Control Agency.</p>
+
+    <p>What I bring is the pairing of that technical work with a writer's habits. As a peer consultant at the St. Thomas Center for Writing, I spend my days helping people figure out what they're really trying to say. That's the same skill I use when I turn a confusing user flow into a simple one, write documentation for a teammate, or sit down with a client to find out what they actually need. My English minor taught me to look at technology from the human side: who it serves, and who it might hurt. Leading my campus Cru group through a rebuilding year taught me how to take ownership when no one else is there to do it.</p>
+
+    <p><span class="todo">[Optional: add a sentence about what you're looking for, e.g. software engineering or security roles after May 2027.]</span></p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Technical</h3>
+        <ul>
+          <li>Java</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>C</li>
+          <li>React</li><li>Next.js</li><li>Node.js</li><li>p5.js</li>
+          <li>PostgreSQL &amp; Prisma</li><li>AWS (Cognito, SST)</li><li>Vercel</li>
+          <li>Git &amp; GitHub</li><li>Linux command line</li><li>Debugging</li>
+          <li>Full-stack development</li><li>AI-assisted development (Claude Code)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Professional</h3>
+        <ul>
+          <li>Technical writing</li><li>Mentoring &amp; coaching</li><li>Guiding conversations</li>
+          <li>Communication</li><li>Collaboration</li><li>Leadership</li>
+          <li>Working with clients</li><li>Giving and receiving feedback</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS & EXPERIENCES -->
+  <section id="projects">
+    <h2>Projects &amp; Experiences</h2>
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="cs">CS / Technical</button>
+      <button data-filter="noncs">Non-CS &amp; Interdisciplinary</button>
+    </div>
+
+    <!-- 1. GreenStep (capstone, SOAR) -->
+    <article class="entry" data-type="cs">
+      <figure>
+        <img src="images/greenstep-landing.png" alt="GreenStep landing page: make your workplace greener, one action at a time">
+        <figcaption>GreenStep landing page</figcaption>
+      </figure>
+      <div>
+        <span class="tag cs">CS / Technical</span><span class="tag story">SOAR</span>
+        <h3>GreenStep: Employee Sustainability Challenge (CISC 480 Capstone)</h3>
+        <p class="meta">Fall 2026 &middot; Team of 4 &middot; Community partner: Minnesota GreenStep Cities / MPCA &middot; <a href="https://github.com/eyoelshim/EcoChallengeFall2026">Repository</a></p>
+        <dl class="soar">
+          <dt>Situation</dt>
+          <dd>In my <span class="kw">senior capstone</span>, my four-person team built GreenStep, a <span class="kw">gamified</span> web platform for Minnesota GreenStep Cities and the MPCA. It replaces the spreadsheets they used to run employee <span class="kw">sustainability</span> challenges with team leaderboards, streaks, and an admin console.</dd>
+          <dt>Obstacle</dt>
+          <dd>I owned the challenge lifecycle: challenges had to open, close, reopen, and accept late logs correctly. Our servers ran on UTC, but the partner works in Central Time, so actions logged near midnight <span class="todo">[could land on the wrong day; confirm and describe what you saw]</span>.</dd>
+          <dt>Action</dt>
+          <dd>Using <span class="kw">Next.js</span>, <span class="kw">TypeScript</span>, and <span class="kw">Prisma</span>, I built the challenge edit and reopen workflow, added a two-week grace period for late logging, and moved all challenge-day math to America/Chicago with daylight-saving-safe <span class="kw">time zone</span> handling. I also built shareable invite links so employees could join with one click, connected the challenge pages to our live <span class="kw">PostgreSQL</span> database, and seeded it with MPCA's past programs.</dd>
+          <dt>Result</dt>
+          <dd>Admins can now create, clone, and reopen challenges without touching the database, and employees join through a single link. <span class="todo">[Add an outcome: partner feedback, demo, or how it will be used.]</span></dd>
+        </dl>
+        <p><strong>My contribution:</strong> challenge lifecycle (edit/reopen, grace period, time zones), invite links, and live database integration and seeding.</p>
+        <p class="keywords"><strong>Keywords:</strong> senior capstone, gamified, sustainability, Next.js, TypeScript, Prisma, PostgreSQL, time zone</p>
+      </div>
+    </article>
+
+    <!-- 2. AI Journaling Research -->
+    <article class="entry" data-type="cs">
+      <figure>
+        <img class="fit" src="images/research-flow.svg" alt="Diagram of the rebuilt AI journaling app architecture">
+        <figcaption>The rebuilt architecture <span class="todo">[or swap in an app screenshot]</span></figcaption>
+      </figure>
+      <div>
+        <span class="tag cs">CS / Technical</span>
+        <h3>CS Research Assistant: Reflective AI Journaling App</h3>
+        <p class="meta">University of St. Thomas &middot; June 2025 &ndash; September 2026</p>
+        <p>As an <span class="kw">undergraduate research</span> assistant, I worked on a reflective journaling app that uses <span class="kw">AI</span> to help users look back on their day. I implemented event and calendar features that send daily event transcripts to the <span class="kw">OpenAI API</span> for reflective feedback, and set up <span class="kw">AWS Cognito</span> for sign-in along with the project's databases on AWS.</p>
+        <p>Having worked on the original version, I knew its user flow was confusing. In Summer 2026 I <span class="kw">refactored</span> the entire project, using Claude Code to simplify the architecture and move it onto the <span class="kw">SST</span> framework, so the app is easier both to use and to maintain. Along the way I debugged and improved code written by several researchers in a shared codebase.</p>
+        <p class="keywords"><strong>Keywords:</strong> undergraduate research, AI, OpenAI API, AWS Cognito, refactored, SST</p>
+      </div>
+    </article>
+
+    <!-- 3. Motive Music -->
+    <article class="entry" data-type="cs">
+      <figure>
+        <img class="fit" src="images/motive-music.svg" alt="Illustration of a step sequencer controlled by hand gestures">
+        <figcaption><a href="https://ebintkalloor.github.io/MotiveMusic">Try the live demo</a></figcaption>
+      </figure>
+      <div>
+        <span class="tag cs">CS / Technical</span>
+        <h3>Motive Music: Hand-Controlled Audio Sequencer</h3>
+        <p class="meta"><span class="todo">[Course or semester, e.g. Creative Coding]</span> &middot; <a href="https://github.com/EbinTKalloor/MotiveMusic">Repository</a></p>
+        <p>Motive Music is an interactive browser app that lets you play music with your hands. Using <span class="kw">JavaScript</span> and <span class="kw">p5.js</span>, I built a set of step sequencers that respond to <span class="kw">gesture recognition</span> from a webcam. The <span class="kw">HandPose</span> model detects hand signs that toggle tracks, change scales, and adjust tempo, while p5.js draws visual feedback so players can see what each gesture did.</p>
+        <p class="keywords"><strong>Keywords:</strong> JavaScript, p5.js, gesture recognition, HandPose</p>
+      </div>
+    </article>
+
+    <!-- 4. Writing Center (failure story) -->
+    <article class="entry" data-type="noncs">
+      <figure>
+        <img class="fit" src="images/writing-center.svg" alt="Checklist: attach feedback, re-read summary, check attachment, send">
+        <figcaption>The checklist I follow now</figcaption>
+      </figure>
+      <div>
+        <span class="tag noncs">Non-CS</span><span class="tag story">Failure story</span>
+        <h3>Peer Consultant, Center for Writing</h3>
+        <p class="meta">University of St. Thomas &middot; September 2024 &ndash; Present</p>
+        <p>As a <span class="kw">peer consultant</span>, I meet one-on-one with students and use <span class="kw">inquiry-based</span> questions to help them improve the clarity and organization of their writing, then send written <span class="kw">feedback</span> after the session.</p>
+        <dl class="soar">
+          <dt>What I was trying to do</dt>
+          <dd>I take pride in giving students thorough written feedback after each session so they have something concrete to revise from.</dd>
+          <dt>What didn't go as well as I hoped</dt>
+          <dd>After one session, I sent my follow-up email but forgot to attach the feedback document. <span class="todo">[What happened for the student: confused, short on time, frustrated?]</span> Sorting it out became a long back-and-forth over email, and the student went without feedback they were counting on.</dd>
+          <dt>What I learned and do differently now</dt>
+          <dd>I took <span class="kw">accountability</span> right away, apologized, and <span class="todo">[sent the document / offered a follow-up session]</span>. I learned that the last step of my work matters as much as the session itself. Now I attach the document first and check that it opens before I hit send. <span class="todo">[Only keep this if true:]</span> It hasn't happened since.</dd>
+        </dl>
+        <p class="keywords"><strong>Keywords:</strong> peer consultant, inquiry-based, feedback, accountability</p>
+      </div>
+    </article>
+
+    <!-- 5. Cru (SOAR) -->
+    <article class="entry" data-type="noncs">
+      <figure>
+        <img class="fit" src="images/cru.svg" alt="Bar chart: membership grew from 5 to 15">
+        <figcaption>Membership growth <span class="todo">[or a group photo]</span></figcaption>
+      </figure>
+      <div>
+        <span class="tag noncs">Non-CS</span><span class="tag story">SOAR</span>
+        <h3>Cru Club Leadership</h3>
+        <p class="meta">University of St. Thomas &middot; <span class="todo">[Dates]</span></p>
+        <dl class="soar">
+          <dt>Situation</dt>
+          <dd>I'm part of Cru, a <span class="kw">student organization</span> at St. Thomas. Last year, most of our members graduated.</dd>
+          <dt>Obstacle</dt>
+          <dd>We were down to five members with no established leaders, and the club was at risk of fading out.</dd>
+          <dt>Action</dt>
+          <dd>I stepped into a <span class="kw">leadership</span> role. <span class="todo">[What you actually did for recruiting, e.g. involvement fair tables, personal invitations, regular events, giving new members roles.]</span></dd>
+          <dt>Result</dt>
+          <dd>Membership grew from 5 to 15, tripling the club through <span class="kw">community building</span> and <span class="kw">recruiting</span>. <span class="todo">[Add one more outcome if you have one.]</span></dd>
+        </dl>
+        <p class="keywords"><strong>Keywords:</strong> student organization, leadership, community building, recruiting</p>
+      </div>
+    </article>
+
+    <!-- 6. ENGL 121 essay (outside CS) -->
+    <article class="entry" data-type="noncs">
+      <figure>
+        <a href="files/Modern_Slaves_Essay.pdf"><img src="images/essay-page1.png" alt="First page of the essay Modern Slaves"></a>
+        <figcaption><a href="files/Modern_Slaves_Essay.pdf">Read the full essay (PDF)</a></figcaption>
+      </figure>
+      <div>
+        <span class="tag noncs">Outside CS</span>
+        <h3>"Modern Slaves": Essay for ENGL 121</h3>
+        <p class="meta">ENGL 121: Critical Thinking: Literature and Writing &middot; University of St. Thomas</p>
+        <p>In this <span class="kw">literary analysis</span>, I read Matthew Desmond's article on the roots of American capitalism alongside <span class="kw">Frederick Douglass</span>'s <em>Narrative</em>. I argue that practices from the plantation economy, especially the constant <span class="kw">surveillance</span> and measurement of workers, live on in today's <span class="kw">labor</span> practices, and that treating people as resources is what lets those practices continue.</p>
+        <p>This essay shapes how I think as a developer. Much of the software I build collects data about people, including GreenStep, which tracks employee actions. Writing it taught me to ask whether a system serves the people it measures, which is a question of <span class="kw">ethics</span> as much as engineering.</p>
+        <p class="keywords"><strong>Keywords:</strong> literary analysis, Frederick Douglass, surveillance, labor, ethics</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p><a href="files/Ebin_Thomas_Resume.pdf">Download my resume (PDF)</a></p>
+    <a href="files/Ebin_Thomas_Resume.pdf"><img class="resume-img" src="images/resume-preview.png" alt="Ebin Thomas one-page resume"></a>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Ebin Thomas &middot; Built for CISC 480 at the University of St. Thomas &middot; <a href="https://github.com/EbinTKalloor">GitHub</a>
+</footer>
+
+<script>
+  // Project filter buttons
+  document.querySelectorAll('.filters button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.entry').forEach(e => {
+        e.style.display = (f === 'all' || e.dataset.type === f) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

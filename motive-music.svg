@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="system-ui,sans-serif">
+<rect width="640" height="360" fill="#1b1d2b"/>
+<text x="320" y="44" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Motive Music: hand gestures to sound</text>
+<g fill="#6c7bd9"><rect x="80" y="90" width="44" height="44" rx="6"/><rect x="140" y="90" width="44" height="44" rx="6" opacity=".3"/><rect x="200" y="90" width="44" height="44" rx="6"/><rect x="260" y="90" width="44" height="44" rx="6" opacity=".3"/>
+<rect x="80" y="150" width="44" height="44" rx="6" opacity=".3"/><rect x="140" y="150" width="44" height="44" rx="6"/><rect x="200" y="150" width="44" height="44" rx="6" opacity=".3"/><rect x="260" y="150" width="44" height="44" rx="6"/>
+<rect x="80" y="210" width="44" height="44" rx="6"/><rect x="140" y="210" width="44" height="44" rx="6"/><rect x="200" y="210" width="44" height="44" rx="6" opacity=".3"/><rect x="260" y="210" width="44" height="44" rx="6" opacity=".3"/></g>
+<g fill="#f2c14e" stroke="#f2c14e" stroke-width="3"><circle cx="470" cy="210" r="8"/><circle cx="440" cy="120" r="6"/><circle cx="470" cy="105" r="6"/><circle cx="500" cy="112" r="6"/><circle cx="525" cy="140" r="6"/>
+<path d="M470 210L440 120M470 210L470 105M470 210L500 112M470 210L525 140" fill="none"/></g>
+<text x="320" y="310" text-anchor="middle" font-size="14" fill="#c8cbe0">Replace with a screenshot of the live demo</text>
+</svg>
