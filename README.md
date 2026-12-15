@@ -2,36 +2,33 @@
 
 **CISC 480: Senior Capstone, Fall 2026** · Live portfolio: https://ebintkalloor.github.io
 
-<!--
-REFLECTION OUTLINE: replace this whole comment with your own 1,000–1,200 word reflection.
-Suggested theme: "Technology that measures people: who does it serve?"
-Disciplines to name explicitly: Computer Science + Literature/English (optionally Environmental Studies).
+The Ethics of Data Measurement
 
-1. The problem (~200 words)
-   - Software increasingly tracks people: workplace productivity tools, apps that log behavior.
-   - Why it matters to you and to the common good; connect to St. Thomas's mission
-     (dignity of the person, working for the common good).
+Almost every piece of software I have built in college measures people in some way. GreenStep counts the sustainable actions employees log. The AI journaling app I worked on as a research assistant reads what users write about their day. Even my creative coding project, Motive Music, a hand-gesture-controlled audio sequencer, watches a person's hands through a webcam. As I finish my degree, the problem I keep coming back to is this: when technology measures people, how do we make sure it serves them instead of reducing them to data resources? Since I plan to focus on a career in software development and hopefully specialize in cybersecurity later down the line, this is a very important ethical question to me. It also connects directly to the University of St. Thomas's commitment to the dignity of every person and to the common good. In this reflection, I will explore this problem with both my technical and non-technical disciplines (Computer Science and English).
 
-2. The CS lens (~250 words)
-   - GreenStep: built for MPCA to encourage sustainable habits by tracking employee actions.
-     A tracking tool used for a good cause. What design choices kept it serving employees?
-   - AI journaling research: personal data sent to an AI API; privacy and trust.
+Literature’s Critical Lens
 
-3. The literature lens (~250 words)
-   - ENGL 121 "Modern Slaves" essay: Desmond and Douglass on surveillance and measuring workers.
-   - How reading this changed the questions you ask when you build software.
+I first started thinking seriously about this problem outside of computer science, in ENGL 121: Critical Thinking: Literature and Writing. For my essay "Modern Slaves," I connected Matthew Desmond's article on the roots of American capitalism with Frederick Douglass's *Narrative*. Desmond argues that the constant measurement and accounting of workers on plantations came before and heavily influenced industrial management. Douglass’s description of an overseer, Mr. Covey, who hid and watched enslaved people so that they would have to work inhumanely without rest is eerily reminiscent of our current work culture, though it is not to the same degree of violence. My essay argued that modern workplaces still use these ideas through quotas, tracking, and data collection, and that the real danger is treating people as resources.
 
-4. Growth: technical and non-technical (~250 words)
-   - SOAR story: GreenStep lifecycle / time-zone work, or Cru leadership.
-   - Failure -> learning -> change: the Writing Center missing attachment.
-   - How writing and coaching skills complement coding (clarifying needs, documentation).
-   - Which of these you'd use for "Tell me about a time when..." questions, and why.
+At the time, I wrote that essay as an English assignment. Looking back, it changed how I see my own field. Literature taught me to ask questions that code does not ask on its own: who is being watched, who benefits from the watching, and what it feels like to be on the other side of the system. Data collection is never neutral, because it always reflects the goals of whoever designed it.
 
-5. Beyond graduation (~150 words)
-   - How you'll keep engaging this issue (security/privacy career, Security+, ethical design habits).
-   - How you'll keep developing both skill sets.
--->
+The Computer Science Lens
 
-## Academic Honesty
+My senior capstone put that question in front of me directly. My four-person team built GreenStep for Minnesota GreenStep Cities and the Minnesota Pollution Control Agency. It is a gamified platform where employees log sustainable actions, earn points, and compete on team leaderboards. On paper, GreenStep is exactly the kind of system my essay warned about: it tracks what employees do. The difference is in its purpose and its design. GreenStep exists to encourage people to care for the environment with participation voluntary and points meant to motivate rather than punish.
 
-[Your honesty statement here, if your instructor wants it in the repo as well as on Canvas.]
+My part of the project was the challenge lifecycle. Using Next.js, TypeScript, and Prisma (a tech stack I had to learn on the fly), I built the workflow for editing and reopening challenges, added a two-week grace period for late logging, and built shareable invite links. The most technical problem I faced was time zones. Our servers ran on UTC, but our partner works in Central Time, so actions logged near midnight could land on the wrong day, and challenges could end early. I moved all of the challenge-day logic to America/Chicago with daylight-saving-safe handling. This sounds like a small detail, but it is a quality issue. A system like this should be functioning smoothly to encourage sustainable behavior as our community partners intended. 
+
+My research on the AI journaling app raised the same questions in a more personal way. That app sends a user's daily events to an AI model to generate reflective feedback. I implemented authentication with AWS Cognito and later rebuilt the whole project to make the user flow simpler. Working with something as private as a journal made me take security and trust seriously. Simplicity is not only about convenience. A confusing system is one that users cannot understand, and people cannot truly trust a system they do not understand. In the end, even though I had managed to make the web app as secure as I could, I was still handing personal user data to an LLM, which led back to my question of data ethics and helped inspire growth as I learned more on this subject.
+
+Growth In a Professional Setting
+
+Not all of my growth came from technical work. As a peer consultant at the St. Thomas Center for Writing, I help students figure out what they are really trying to say. That job taught me to listen and ask questions before giving answers, which is the same skill I use when I sit down with a client to learn what they actually need.
+
+It is also where I learned one of my most important lessons from a failure. After one session, I sent a student my follow-up email but forgot to attach the feedback document. Sorting it out turned into a long back-and-forth over email, and the student went without feedback they were counting on. I took responsibility, apologized, and sent the document as soon as I could. What I learned is that the last step of my work matters as much as the session itself. Now I check every email for its attachment before I send it, and I have not had that problem since. I bring the same habit to software: a feature is not done until it has been checked from the user's side.
+
+Leadership has shaped me as well. When most of the members of Cru graduated, our club was down to five people with no established leaders. I stepped into the role of president and, together with my vice president, organized collaborations with other faith-based clubs and events on campus. Membership grew from five to fifteen. That experience taught me that people are not just numbers on a roster and that they respond when they feel invited and included, which is also true of the people who use the software I build. 
+
+
+Beyond Graduation
+
+After I graduate, I want to work as a full-stack developer with a focus on the backend, which is where data is stored, protected, and decided on. My St. Thomas education has prepared me for that work in two ways. Computer science gave me the technical skills to build reliable systems, and my English courses and my work at the Writing Center taught me to think about the people those systems affect. I am continuing to grow in both areas by studying for the CompTIA Security+ certification so I can better protect user data, and by continuing to practice clear communication with teammates and users. Whenever I design a system that measures people, I plan to keep asking the question that started with a literature essay: does this system serve the people it measures?
